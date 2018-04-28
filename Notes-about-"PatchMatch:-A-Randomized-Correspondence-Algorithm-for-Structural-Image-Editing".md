@@ -38,3 +38,5 @@
 - [PatchMatch: A Randomized Correspondence Algorithm for Structural Image Editing pdf](http://gfx.cs.princeton.edu/pubs/Barnes_2009_PAR/patchmatch.pdf) SIGGRAPH 2009, Connelly Barnes, Eli Shechtman, Adam Finkelstein, Dan B Goldman
 - [homepage for PatchMatch](http://gfx.cs.princeton.edu/pubs/Barnes_2009_PAR/index.php)
 - [Alexei (Alyosha) Efros Homepage](https://people.eecs.berkeley.edu/~efros/)
+- [bidirectionalsimilarity.wiki@imagestack](https://code.google.com/archive/p/imagestack/wikis/bidirectionalsimilarity.wiki)
+- [ImageStack@github](https://github.com/abadams/ImageStack)
