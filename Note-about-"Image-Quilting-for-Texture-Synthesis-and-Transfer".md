@@ -9,7 +9,7 @@
   > - the algorithm fails for more structured textures.
 - Approaches. 
   > - texture is synthesized by taking a **random noise image** and **coercing** it to have the same relevant statistics as in the input image.
-  > - An opposite approach is to start with an input image and randomize it in such a way that only the statistics to be matched are preserved.
+  > - An opposite approach is to start with an **input image** and **randomize** it in such a way that only the statistics to be matched are preserved.
 
 
 ---
