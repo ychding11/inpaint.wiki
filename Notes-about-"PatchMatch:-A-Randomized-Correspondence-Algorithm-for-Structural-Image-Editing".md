@@ -1,6 +1,7 @@
 ## notes
 - **Patch-based sampling** methods have become a popular tool for image and video synthesis and analysis.
-- Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based **methods by sampling patches from a texture example and pasting them in the synthesized image.
+  > - Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based **methods by sampling patches from a texture example and pasting them in the synthesized image.
+  > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions
 
 - operations
   > - image retargeting allow images to be resized to a new aspect ratio – the computer automatically produces a good likeness of the contents of the original image but with new dimensions.
