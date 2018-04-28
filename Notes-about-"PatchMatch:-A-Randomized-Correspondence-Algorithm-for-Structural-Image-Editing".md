@@ -26,6 +26,13 @@
 # Contribution
 - a fast randomized approximation algorithm for computing the nearest-neighbor field between two disjoint image regions
 
+# Editing Tool Background
+-  bidirectional similarity synthesis approach
+   > - This method is based on a bidirectional distance measure between pairs of images - the source (input) image S and a target (output) image T.     
+- The measure consists of two terms   
+  > 1. The **completeness term** ensures that the output image contains as much visual information from the input as possible and therefore is a good summary. 
+  > 1. The coherence term ensures that the output is coherent w.r.t. the input and that new visual structures (artifacts) are penalized.
+
 
 ## Refrence
 - [PatchMatch: A Randomized Correspondence Algorithm for Structural Image Editing pdf](http://gfx.cs.princeton.edu/pubs/Barnes_2009_PAR/patchmatch.pdf) SIGGRAPH 2009, Connelly Barnes, Eli Shechtman, Adam Finkelstein, Dan B Goldman
