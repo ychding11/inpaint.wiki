@@ -1,4 +1,4 @@
-## notes
+## Background & History
 - **Patch-based sampling** methods have become a popular tool for image and video synthesis and analysis.
   > - Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based **methods by sampling patches from a texture example and pasting them in the synthesized image.
   > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions. 
@@ -23,8 +23,9 @@
    > - Approaching this problem with a na¨ıve brute force search is expensive.
    > these tree-based acceleration structures use memory in the order of O(M) 
 
+# Contribution
 - a fast randomized approximation algorithm for computing the nearest-neighbor field between two disjoint image regions
-- 
+
 
 ## Refrence
 - [PatchMatch: A Randomized Correspondence Algorithm for Structural Image Editing pdf](http://gfx.cs.princeton.edu/pubs/Barnes_2009_PAR/patchmatch.pdf) SIGGRAPH 2009, Connelly Barnes, Eli Shechtman, Adam Finkelstein, Dan B Goldman
