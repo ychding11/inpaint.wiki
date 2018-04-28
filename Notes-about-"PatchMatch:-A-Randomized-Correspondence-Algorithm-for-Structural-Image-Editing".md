@@ -1,9 +1,15 @@
 ## notes
 - **Patch-based sampling** methods have become a popular tool for image and video synthesis and analysis.
   > - Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based **methods by sampling patches from a texture example and pasting them in the synthesized image.
-  > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions
+  > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions. 
+  > - This iterative multi-scale optimization algorithm repeatedly searches for nearest neighbor patches for all hole pixels in parallel.
+  > - The high synthesis quality of patch optimization methods comes at the expense of **more search iterations**, which is the clear complexity bottleneck in all of these methods.
+  > - Various speedups for this search have been proposed, generally involving tree structures such as TSVQ [Wei and Levoy
+2000], kd-trees [Hertzmann et al. 2001; Wexler et al. 2007; Kopfet al. 2007], and VP-trees [Kumar et al. 2008]
+  > -  approximate search is often used in conjunction with dimensionality reduction techniques such as PCA.
+  > -  Ashikhmin [2001] proposed a local propagation technique exploiting local coherence in the synthesis process by limiting the search space for a patch to **the source locations of its neighbors** in the exemplar texture.
 
-- operations
+- Application Category
   > - image retargeting allow images to be resized to a new aspect ratio – the computer automatically produces a good likeness of the contents of the original image but with new dimensions.
   > - image completion let a user simply erase an unwanted portion of an image, and the computer automatically synthesizes a fill region that plausibly matches the remainder of the image.
   > - Image reshuffling algorithms make it possible to grab portions of the image and move them around – the computer automatically synthesizes the remainder of the image so as to resemble the original while respecting the moved regions.
