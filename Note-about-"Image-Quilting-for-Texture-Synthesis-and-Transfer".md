@@ -19,5 +19,15 @@
   > - The conditional distribution of each pixel given all its neighbors synthesized so far is estimated by searching the sample image and finding all similar neighborhoods.
   > - The algorithm produces good results for a wide range of textures, but is excruciatingly slow
 
+- "one-pixel-at-a-time" synthesis algorithms  
+  > - for most complex textures very few pixels actually have a choice of values that can be assigned to them.
+  > - During the synthesis process most pixels have their values totally determined by what has been synthesized so far.
+  > - This means that a lot of searching work is waisted on pixels that already “know their fate”. 
+  > - It seems the unit of synthesis should be something more than a single pixel, a “patch” perhaps.
+- the process of texture synthesis would be
+  > - akin to putting together a jigsaw puzzle
+  > - quilting together the patches, making sure they all fit together
+  > - Determining precisely what are the patches for a given texture and how they are put together is still an open problem
+
 ---
 - [Image Quilting for Texture Synthesis and Transfer](http://graphics.cs.cmu.edu/people/efros/research/quilting/quilting.pdf)
