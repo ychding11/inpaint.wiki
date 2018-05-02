@@ -1,4 +1,4 @@
-## Notes
+## Background Notes
 - it was the pioneering work of Bela Julesz on texture discrimination [12] that paved the way for the development of the field Texture analysis and synthesis.
   > - two texture images will be perceived by human observers to be the same if some appropriate statistics of these images match. 
   > - This indicates two main tasks:    
@@ -24,10 +24,19 @@
   > - During the synthesis process most pixels have their values totally determined by what has been synthesized so far.
   > - This means that a lot of searching work is waisted on pixels that already “know their fate”. 
   > - It seems the unit of synthesis should be something more than a single pixel, a “patch” perhaps.
+
+## Texture Synthesis
 - the process of texture synthesis would be
   > - akin to putting together a jigsaw puzzle
   > - quilting together the patches, making sure they all fit together
   > - Determining precisely what are the patches for a given texture and how they are put together is still an open problem
+
+## Texture Transfer
+- For texture transfer, image being synthesized must respect two independent constraints:
+  > - the output are legitimate, synthesized examples of the source texture.
+  > - the correspondence image mapping is respected.
+- a times the block overlap matching error plus (1 - a) times the squared error between the correspondence map pixels within the source texture block and those at the current target image position.
+
 
 ---
 - [Image Quilting for Texture Synthesis and Transfer](http://graphics.cs.cmu.edu/people/efros/research/quilting/quilting.pdf)
