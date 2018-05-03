@@ -23,12 +23,12 @@
    > - Approaching this problem with a na¨ıve brute force search is expensive.
    > these tree-based acceleration structures use memory in the order of O(M) 
 
-# Contribution
+# Patch Match Contribution
 - a fast randomized approximation algorithm for computing the nearest-neighbor field between two disjoint image regions
 
 # Editing Tool Background
 -  bidirectional similarity synthesis approach
-   > - This method is based on a bidirectional distance measure between pairs of images - the source (input) image S and a target (output) image T.     
+   > - This method is based on a bidirectional distance measure between pairs of images: the source (input) image S and a target (output) image T.     
 - The measure consists of two terms   
   > 1. The **completeness term** ensures that the output image contains as much visual information from the input as possible and therefore is a good summary. 
   > 1. The coherence term ensures that the output is coherent w.r.t. the input and that new visual structures (artifacts) are penalized.
