@@ -25,6 +25,7 @@
 
 # Patch Match Contribution
 - a fast randomized approximation algorithm for computing the nearest-neighbor field between two disjoint image regions
+- [algorithm demo]()
 
 # Editing Tool Background
 -  bidirectional similarity synthesis approach
