@@ -4,7 +4,7 @@
   > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions. 
   > - This iterative multi-scale optimization algorithm repeatedly searches for nearest neighbor patches for all hole pixels in parallel.
   > - The high synthesis quality of patch optimization methods comes at the expense of **more search iterations**, which is the clear complexity bottleneck in all of these methods.
-  > - Various speedups for this search have been proposed, generally involving tree structures such as 
+  - Various speedups for this search have been proposed, generally involving tree structures such as 
       - TSVQ [Wei and Levoy2000]
       - kd-trees [Hertzmann et al. 2001; Wexler et al. 2007; Kopfet al. 2007]
       - VP-trees [Kumar et al. 2008]
