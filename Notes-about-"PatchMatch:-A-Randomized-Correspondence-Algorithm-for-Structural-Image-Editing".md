@@ -1,6 +1,6 @@
 ## Background & History
 - **Patch-based sampling** methods have become a popular tool for image and video synthesis and analysis.
-  > - Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based **methods by sampling patches from a texture example and pasting them in the synthesized image.
+  > - Efros and Leung [1999] introduced a simple **non-parametric texture synthesis** method that outperformed many previous **model based** methods by sampling patches from a texture example and pasting them in the synthesized image.
   > - Wexler et al. [2007] formulated the completion problem as a global optimization, thus obtaining more globally consistent completions of large missing regions. 
   > - This iterative multi-scale optimization algorithm repeatedly searches for nearest neighbor patches for all hole pixels in parallel.
   > - The high synthesis quality of patch optimization methods comes at the expense of **more search iterations**, which is the clear complexity bottleneck in all of these methods.
